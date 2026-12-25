@@ -1,0 +1,8 @@
+name = "market-alabbasi"
+compatibility_date = "2026-12-25"
+pages_build_output_dir = "."
+
+# اربط KV من لوحة Cloudflare Pages:
+# Settings > Functions > KV namespace bindings
+# Variable name: STORE
+# Namespace: أنشئ KV جديدًا باسم market-alabbasi-store
